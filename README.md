@@ -1,6 +1,6 @@
 
 
-https://github.com/user-attachments/assets/64f137de-ea43-437c-a736-954bf0fb09e9
+
 
 # REC Crowd Monitor
 
@@ -56,6 +56,7 @@ Watch the simulation: [simulation.mp4](simulation.mp4)
   Once you do this, you can remove the plain link above if you'd like, or keep
   both as a fallback.
 -->
+https://github.com/user-attachments/assets/64f137de-ea43-437c-a736-954bf0fb09e9
 
 ---
 
