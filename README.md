@@ -24,6 +24,10 @@ The system uses a **hybrid IoT sensing approach**, a cloud pipeline, and a nativ
   <em>Left: Live Status tab showing real-time crowd levels at REC Cafe, Hut Cafe, and REC Mart. Right: Support tab.</em>
 </p>
 
+<p align="center">
+  <em>Note: The crowd data shown above is simulated/mock data for demonstration purposes. Live data will be reflected once the physical sensors are installed and deployed at each location.</em>
+</p>
+
 👉 Application source code: [REC-CROWD-APPLICATION](https://github.com/vijayakumar-14/REC-CROWD-APPLICATION)
 
 ---
