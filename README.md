@@ -14,6 +14,16 @@ REC Crowd Monitor helps students, faculty, and visitors at REC check the **live 
 
 The system uses a **hybrid IoT sensing approach**, a cloud pipeline, and a native Android app to turn campus open spaces into "smart spaces."
 
+<p align="center">
+  <img src="screenshots/live_status.png" alt="Live Status Screen" width="260"/>
+  &nbsp;&nbsp;
+  <img src="screenshots/support_tab.png" alt="Support Tab" width="260"/>
+</p>
+
+<p align="center">
+  <em>Left: Live Status tab showing real-time crowd levels at REC Cafe, Hut Cafe, and REC Mart. Right: Support tab.</em>
+</p>
+
 👉 Application source code: [REC-CROWD-APPLICATION](https://github.com/vijayakumar-14/REC-CROWD-APPLICATION)
 
 ---
