@@ -108,15 +108,22 @@ See the Technical Report (Section 4.4) for the full rationale.
 ## 📁 Repository Contents
 
 ```
-├── REC_Crowd_Monitor_Technical_Report.docx   # Full technical report (Sections 1–13 + Appendices A & B)
-├── REC_Crowd_Monitor_Presentation.pptx/pdf   # Presentation slides
+REC-CROWD/
+├── README.md
+├── REC_Crowd_Monitor_Presentation.pdf
+├── REC_Crowd_Monitor_Technical_Report.pdf
+├── source/
+│   ├── REC_Crowd_Monitor_Presentation.pptx
+│   └── REC_Crowd_Monitor_Technical_Report.docx
 ├── diagrams/
 │   ├── system_architecture_diagram.png
 │   ├── block_diagram.png
 │   └── flowchart.png
-├── Bill_of_Materials.xlsx / .pdf
-├── Cost_Estimation.xlsx / .pdf
-└── README.md
+├── screenshots/
+│   ├── live_status.png
+│   └── support_tab.png
+├── Bill_of_Materials.xlsx
+└── Cost_Estimation.xlsx
 ```
 
 ---
