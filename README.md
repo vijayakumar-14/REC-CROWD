@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/64f137de-ea43-437c-a736-954bf0fb09e9
+
 # REC Crowd Monitor
 
 **An IoT-Based Real-Time Crowd Monitoring & Management System for College Open Spaces**
