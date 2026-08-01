@@ -1,7 +1,3 @@
-
-
-
-
 # REC Crowd Monitor
 
 **An IoT-Based Real-Time Crowd Monitoring & Management System for College Open Spaces**
@@ -12,7 +8,7 @@ Author: **Vijaya Kumar A** — Mechatronics Engineering Department
 
 ---
 
-## Overview
+## 📌 Overview
 
 REC Crowd Monitor helps students, faculty, and visitors at REC check the **live crowd status** of three high-footfall open campus spaces — **REC Cafe, Hut Cafe, and REC Mart** — before walking there, so they can pick the least crowded spot and spend less time waiting and more time on their break.
 
@@ -36,37 +32,21 @@ Application source code: [REC-CROWD-APPLICATION](https://github.com/vijayakumar-
 
 ---
 
-## Circuit Simulation (Wokwi)
+## 🎥 Circuit Simulation (Wokwi)
 
 A working circuit simulation of the sensing logic was built and tested on **Wokwi**.
 
-Watch the simulation: [simulation.mp4](simulation.mp4)
-
-<!--
-  To make this play as an inline video directly in the README (instead of just
-  a download link), do the following on GitHub.com:
-  1. Open this README.md file in the GitHub web editor (click the pencil / Edit icon).
-  2. Click into the body wherever you want the video to appear (e.g. right below
-     this section heading).
-  3. Drag and drop simulation.mp4 from your computer directly into the text box.
-  GitHub will automatically upload it to its media CDN and insert a special
-  video embed tag -- this is the only way GitHub renders an inline, playable
-  video preview in a README. A plain link or relative path (like the one above)
-  will only ever show as a clickable download link, not an inline player.
-  Once you do this, you can remove the plain link above if you'd like, or keep
-  both as a fallback.
--->
 https://github.com/user-attachments/assets/64f137de-ea43-437c-a736-954bf0fb09e9
 
 ---
 
-## The Problem
+## 🧩 The Problem
 
 Students face unpredictable overcrowding at popular campus spots with **no advance warning** — they only find out a spot is packed after walking there, wasting their limited break time, while equally good alternatives sit empty nearby.
 
 ---
 
-## The Solution
+## 💡 The Solution
 
 An IoT sensor network at each location detects real-time occupancy, classifies it as **Low / Moderate / High**, and pushes the live status to the REC Crowd Monitor app — before students even leave their seats.
 
@@ -74,7 +54,7 @@ An IoT sensor network at each location detects real-time occupancy, classifies i
 
 ---
 
-## System Architecture (3-Tier)
+## 🏗️ System Architecture (3-Tier)
 
 | Tier | Layer | Description |
 |---|---|---|
@@ -96,7 +76,7 @@ See the Technical Report (Section 4.4) for the full rationale.
 
 ---
 
-## Hardware & Software Stack
+## 🔧 Hardware & Software Stack
 
 **Hardware:** HC-SR04 ultrasonic sensor, ESP32 microcontroller, ESP32-CAM modules, 5V power supply with battery backup, weatherproof enclosures.
 
@@ -106,7 +86,7 @@ Reference firmware for both sensing node types is in the [`firmware/`](firmware)
 
 ---
 
-## Expected Performance
+## 📊 Expected Performance
 
 | Metric | Target |
 |---|---|
@@ -118,7 +98,7 @@ Reference firmware for both sensing node types is in the [`firmware/`](firmware)
 
 ---
 
-## Feasibility
+## 💰 Feasibility
 
 - **Estimated pilot cost:** approx. ₹4,550 - ₹5,000 for all 3 locations
 - **Cloud hosting:** ₹0 (Firebase free tier)
@@ -126,7 +106,7 @@ Reference firmware for both sensing node types is in the [`firmware/`](firmware)
 
 ---
 
-## Measurable Impact (Projected)
+## 📈 Measurable Impact (Projected)
 
 - Up to ~40% reduction in average waiting/search time at canteens
 - Reduced unnecessary walking to overcrowded spots
@@ -135,7 +115,7 @@ Reference firmware for both sensing node types is in the [`firmware/`](firmware)
 
 ---
 
-## Repository Contents
+## 📁 Repository Contents
 
 ```
 REC-CROWD/
@@ -159,7 +139,7 @@ REC-CROWD/
 
 ---
 
-## Future Scope
+## 🚀 Future Scope
 
 - Campus Wi-Fi footfall analytics integration for higher accuracy
 - AI-based crowd prediction (forecasting peak times from historical data)
@@ -168,13 +148,13 @@ REC-CROWD/
 
 ---
 
-## Related Repository
+## 🔗 Related Repository
 
 - **Application source code:** [REC-CROWD-APPLICATION](https://github.com/vijayakumar-14/REC-CROWD-APPLICATION)
 
 ---
 
-## License
+## 📄 License
 
 This project was developed for academic submission (DEVS Club IoT Task Evaluation, Rajalakshmi Engineering College).
 
