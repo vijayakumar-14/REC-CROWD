@@ -1,0 +1,131 @@
+# REC Crowd Monitor
+
+**An IoT-Based Real-Time Crowd Monitoring & Management System for College Open Spaces**
+
+Submitted for DEVS Club — IoT Task Evaluation, Rajalakshmi Engineering College
+
+Author: **Vijaya Kumar A** — Mechatronics Engineering Department
+
+---
+
+## 📌 Overview
+
+REC Crowd Monitor helps students, faculty, and visitors at REC check the **live crowd status** of three high-footfall open campus spaces — **REC Café, Hut Café, and REC Mart** — before walking there, so they can pick the least crowded spot and spend less time waiting and more time on their break.
+
+The system uses a **hybrid IoT sensing approach**, a cloud pipeline, and a native Android app to turn campus open spaces into "smart spaces."
+
+👉 Application source code: [REC-CROWD-APPLICATION](https://github.com/vijayakumar-14/REC-CROWD-APPLICATION)
+
+---
+
+## 🧠 The Problem
+
+Students face unpredictable overcrowding at popular campus spots with **no advance warning** — they only find out a spot is packed after walking there, wasting their limited break time, while equally good alternatives sit empty nearby.
+
+---
+
+## 💡 The Solution
+
+An IoT sensor network at each location detects real-time occupancy, classifies it as **Low / Moderate / High**, and pushes the live status to the REC Crowd Monitor app — before students even leave their seats.
+
+**Sense → Stream → Classify → Display**
+
+---
+
+## 🏗️ System Architecture (3-Tier)
+
+| Tier | Layer | Description |
+|---|---|---|
+| 1 | Sensing Layer | Hybrid sensing per location (see below) |
+| 2 | Cloud Layer | Wi-Fi (MQTT/HTTP) → Firebase Realtime Database → threshold classification |
+| 3 | Application Layer | REC Crowd Monitor app (student live-status view) + Admin Dashboard (analytics) |
+
+### Hybrid Sensing Approach
+
+A single entry/exit counting method doesn't work reliably everywhere — open, multi-access spaces cause counting drift. So sensing is chosen per location type:
+
+| Location | Type | Sensing Method |
+|---|---|---|
+| **REC Café** | Single-doorway | Ultrasonic entry/exit counting (HC-SR04 + ESP32) |
+| **Hut Café** | Open, multi-access | AI-based direct occupancy counting (ESP32-CAM + on-device person-detection model) |
+| **REC Mart** | Open, multi-access | AI-based direct occupancy counting (ESP32-CAM + on-device person-detection model) |
+
+See the Technical Report (Section 4.4) for the full rationale.
+
+---
+
+## 🔧 Hardware & Software Stack
+
+**Hardware:** HC-SR04 ultrasonic sensor, ESP32 microcontroller, ESP32-CAM modules, 5V power supply with battery backup, weatherproof enclosures.
+
+**Software:** Arduino IDE / C++ (firmware), MQTT + HTTP REST API (communication), Firebase Realtime Database (cloud), Google AI Studio + Android Studio (app), Firebase Cloud Messaging + Analytics (notifications & dashboards).
+
+---
+
+## 📊 Expected Performance
+
+| Metric | Target |
+|---|---|
+| Crowd detection accuracy (AI camera) | ~90–95% |
+| Entry/exit count accuracy (ultrasonic) | ~92–97% |
+| Sensor-to-cloud latency | < 1 second |
+| End-to-end update latency | 2–5 seconds |
+| App auto-refresh interval | 15–20 seconds |
+
+---
+
+## 💰 Feasibility
+
+- **Estimated pilot cost:** ≈ ₹4,550 – ₹5,000 for all 3 locations
+- **Cloud hosting:** ₹0 (Firebase free tier)
+- **Scalable:** modular design extends to more locations without core architecture changes
+
+---
+
+## 📈 Measurable Impact (Projected)
+
+- Up to ~40% reduction in average waiting/search time at canteens
+- Reduced unnecessary walking to overcrowded spots
+- More even space utilization across all three locations
+- Data-backed peak-hour insights for campus administration
+
+---
+
+## 📁 Repository Contents
+
+```
+├── REC_Crowd_Monitor_Technical_Report.docx   # Full technical report (Sections 1–13 + Appendices A & B)
+├── REC_Crowd_Monitor_Presentation.pptx/pdf   # Presentation slides
+├── diagrams/
+│   ├── system_architecture_diagram.png
+│   ├── block_diagram.png
+│   └── flowchart.png
+├── Bill_of_Materials.xlsx / .pdf
+├── Cost_Estimation.xlsx / .pdf
+└── README.md
+```
+
+---
+
+## 🚀 Future Scope
+
+- Campus Wi-Fi footfall analytics integration for higher accuracy
+- AI-based crowd prediction (forecasting peak times from historical data)
+- Expansion to library seats, parking lots, and lab occupancy
+- Push notifications for "best time to visit" recommendations
+
+---
+
+## 🔗 Related Repository
+
+- **Application source code:** [REC-CROWD-APPLICATION](https://github.com/vijayakumar-14/REC-CROWD-APPLICATION)
+
+---
+
+## 📄 License
+
+This project was developed for academic submission (DEVS Club IoT Task Evaluation, Rajalakshmi Engineering College).
+
+---
+
+**Designed and Created by Vijaya Kumar A**
