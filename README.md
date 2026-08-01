@@ -8,9 +8,9 @@ Author: **Vijaya Kumar A** — Mechatronics Engineering Department
 
 ---
 
-## 📌 Overview
+## Overview
 
-REC Crowd Monitor helps students, faculty, and visitors at REC check the **live crowd status** of three high-footfall open campus spaces — **REC Café, Hut Café, and REC Mart** — before walking there, so they can pick the least crowded spot and spend less time waiting and more time on their break.
+REC Crowd Monitor helps students, faculty, and visitors at REC check the **live crowd status** of three high-footfall open campus spaces — **REC Cafe, Hut Cafe, and REC Mart** — before walking there, so they can pick the least crowded spot and spend less time waiting and more time on their break.
 
 The system uses a **hybrid IoT sensing approach**, a cloud pipeline, and a native Android app to turn campus open spaces into "smart spaces."
 
@@ -28,17 +28,40 @@ The system uses a **hybrid IoT sensing approach**, a cloud pipeline, and a nativ
   <em>Note: The crowd data shown above is simulated/mock data for demonstration purposes. Live data will be reflected once the physical sensors are installed and deployed at each location.</em>
 </p>
 
-👉 Application source code: [REC-CROWD-APPLICATION](https://github.com/vijayakumar-14/REC-CROWD-APPLICATION)
+Application source code: [REC-CROWD-APPLICATION](https://github.com/vijayakumar-14/REC-CROWD-APPLICATION)
 
 ---
 
-## 🧠 The Problem
+## Circuit Simulation (Wokwi)
+
+A working circuit simulation of the sensing logic was built and tested on **Wokwi**.
+
+Watch the simulation: [simulation.mp4](simulation.mp4)
+
+<!--
+  To make this play as an inline video directly in the README (instead of just
+  a download link), do the following on GitHub.com:
+  1. Open this README.md file in the GitHub web editor (click the pencil / Edit icon).
+  2. Click into the body wherever you want the video to appear (e.g. right below
+     this section heading).
+  3. Drag and drop simulation.mp4 from your computer directly into the text box.
+  GitHub will automatically upload it to its media CDN and insert a special
+  video embed tag -- this is the only way GitHub renders an inline, playable
+  video preview in a README. A plain link or relative path (like the one above)
+  will only ever show as a clickable download link, not an inline player.
+  Once you do this, you can remove the plain link above if you'd like, or keep
+  both as a fallback.
+-->
+
+---
+
+## The Problem
 
 Students face unpredictable overcrowding at popular campus spots with **no advance warning** — they only find out a spot is packed after walking there, wasting their limited break time, while equally good alternatives sit empty nearby.
 
 ---
 
-## 💡 The Solution
+## The Solution
 
 An IoT sensor network at each location detects real-time occupancy, classifies it as **Low / Moderate / High**, and pushes the live status to the REC Crowd Monitor app — before students even leave their seats.
 
@@ -46,7 +69,7 @@ An IoT sensor network at each location detects real-time occupancy, classifies i
 
 ---
 
-## 🏗️ System Architecture (3-Tier)
+## System Architecture (3-Tier)
 
 | Tier | Layer | Description |
 |---|---|---|
@@ -60,43 +83,45 @@ A single entry/exit counting method doesn't work reliably everywhere — open, m
 
 | Location | Type | Sensing Method |
 |---|---|---|
-| **REC Café** | Single-doorway | Ultrasonic entry/exit counting (HC-SR04 + ESP32) |
-| **Hut Café** | Open, multi-access | AI-based direct occupancy counting (ESP32-CAM + on-device person-detection model) |
+| **REC Cafe** | Single-doorway | Ultrasonic entry/exit counting (HC-SR04 + ESP32) |
+| **Hut Cafe** | Open, multi-access | AI-based direct occupancy counting (ESP32-CAM + on-device person-detection model) |
 | **REC Mart** | Open, multi-access | AI-based direct occupancy counting (ESP32-CAM + on-device person-detection model) |
 
 See the Technical Report (Section 4.4) for the full rationale.
 
 ---
 
-## 🔧 Hardware & Software Stack
+## Hardware & Software Stack
 
 **Hardware:** HC-SR04 ultrasonic sensor, ESP32 microcontroller, ESP32-CAM modules, 5V power supply with battery backup, weatherproof enclosures.
 
 **Software:** Arduino IDE / C++ (firmware), MQTT + HTTP REST API (communication), Firebase Realtime Database (cloud), Google AI Studio + Android Studio (app), Firebase Cloud Messaging + Analytics (notifications & dashboards).
 
+Reference firmware for both sensing node types is in the [`firmware/`](firmware) folder.
+
 ---
 
-## 📊 Expected Performance
+## Expected Performance
 
 | Metric | Target |
 |---|---|
-| Crowd detection accuracy (AI camera) | ~90–95% |
-| Entry/exit count accuracy (ultrasonic) | ~92–97% |
+| Crowd detection accuracy (AI camera) | ~90-95% |
+| Entry/exit count accuracy (ultrasonic) | ~92-97% |
 | Sensor-to-cloud latency | < 1 second |
-| End-to-end update latency | 2–5 seconds |
-| App auto-refresh interval | 15–20 seconds |
+| End-to-end update latency | 2-5 seconds |
+| App auto-refresh interval | 15-20 seconds |
 
 ---
 
-## 💰 Feasibility
+## Feasibility
 
-- **Estimated pilot cost:** ≈ ₹4,550 – ₹5,000 for all 3 locations
+- **Estimated pilot cost:** approx. ₹4,550 - ₹5,000 for all 3 locations
 - **Cloud hosting:** ₹0 (Firebase free tier)
 - **Scalable:** modular design extends to more locations without core architecture changes
 
 ---
 
-## 📈 Measurable Impact (Projected)
+## Measurable Impact (Projected)
 
 - Up to ~40% reduction in average waiting/search time at canteens
 - Reduced unnecessary walking to overcrowded spots
@@ -105,30 +130,31 @@ See the Technical Report (Section 4.4) for the full rationale.
 
 ---
 
-## 📁 Repository Contents
+## Repository Contents
 
 ```
 REC-CROWD/
 ├── README.md
 ├── REC_Crowd_Monitor_Presentation.pdf
 ├── REC_Crowd_Monitor_Technical_Report.pdf
-├── source/
-│   ├── REC_Crowd_Monitor_Presentation.pptx
-│   └── REC_Crowd_Monitor_Technical_Report.docx
+├── Cost of Estimations and Bill of Materials.xlsx
+├── simulation.mp4                          # Wokwi circuit simulation recording
+├── source/                                 # Editable original files (pptx/docx)
 ├── diagrams/
-│   ├── system_architecture_diagram.png
-│   ├── block_diagram.png
-│   └── flowchart.png
-├── screenshots/
-│   ├── live_status.png
-│   └── support_tab.png
-├── Bill_of_Materials.xlsx
-└── Cost_Estimation.xlsx
+│   ├── REC_Crowd_Monitor_System_Architecture_Diagram.pdf
+│   ├── REC_Crowd_Monitor_Block_Diagram.pdf
+│   └── REC_Crowd_Monitor_Flowchart.pdf
+├── firmware/
+│   ├── REC_Cafe_Ultrasonic_Node.ino
+│   └── HutCafe_RECMart_AICamera_Node.ino
+└── screenshots/
+    ├── live_status.png
+    └── support_tab.png
 ```
 
 ---
 
-## 🚀 Future Scope
+## Future Scope
 
 - Campus Wi-Fi footfall analytics integration for higher accuracy
 - AI-based crowd prediction (forecasting peak times from historical data)
@@ -137,13 +163,13 @@ REC-CROWD/
 
 ---
 
-## 🔗 Related Repository
+## Related Repository
 
 - **Application source code:** [REC-CROWD-APPLICATION](https://github.com/vijayakumar-14/REC-CROWD-APPLICATION)
 
 ---
 
-## 📄 License
+## License
 
 This project was developed for academic submission (DEVS Club IoT Task Evaluation, Rajalakshmi Engineering College).
 
