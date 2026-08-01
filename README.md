@@ -36,7 +36,15 @@ Application source code: [REC-CROWD-APPLICATION](https://github.com/vijayakumar-
 
 A working circuit simulation of the sensing logic was built and tested on **Wokwi**.
 
-https://github.com/user-attachments/assets/64f137de-ea43-437c-a736-954bf0fb09e9
+
+
+https://github.com/user-attachments/assets/0d3d8c75-b4d2-4361-848e-670f381ead5b
+
+
+https://github.com/user-attachments/assets/eb9d4b09-4a32-42e7-ad47-0d3260553787
+
+
+
 
 ---
 
