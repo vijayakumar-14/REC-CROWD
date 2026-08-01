@@ -143,7 +143,7 @@ REC-CROWD/
 
 - Campus Wi-Fi footfall analytics integration for higher accuracy
 - AI-based crowd prediction (forecasting peak times from historical data)
-- Expansion to library seats, parking lots, and lab occupancy
+- Expansion to library seats, parking lots, and free rooms
 - Push notifications for "best time to visit" recommendations
 
 ---
