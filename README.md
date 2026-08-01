@@ -34,17 +34,19 @@ Application source code: [REC-CROWD-APPLICATION](https://github.com/vijayakumar-
 
 ## 🎥 Circuit Simulation (Wokwi)
 
-A working circuit simulation of the sensing logic was built and tested on **Wokwi**.
+Two working circuit simulations of the sensing logic were built and tested on **Wokwi**, covering the two sensing scenarios used across the three locations.
 
+### 1️⃣ Simulation for Dual Entry — REC Cafe (Ultrasonic Sensing)
 
+Demonstrates the ultrasonic entry/exit logic used at REC Cafe's single doorway: two HC-SR04 sensors detect direction of movement, updating the occupancy count on the ESP32 and pushing the change to Firebase in real time.
 
 https://github.com/user-attachments/assets/0d3d8c75-b4d2-4361-848e-670f381ead5b
 
+### 2️⃣ Simulation for Multiple Entry — Hut Cafe & REC Mart (AI Camera Sensing)
+
+Demonstrates why simple entry/exit counting breaks down in an open, multi-access space with several people entering/leaving from different points at once — and how the ESP32-CAM + on-device AI person-detection approach counts occupancy directly instead, avoiding that ambiguity.
 
 https://github.com/user-attachments/assets/eb9d4b09-4a32-42e7-ad47-0d3260553787
-
-
-
 
 ---
 
@@ -131,8 +133,10 @@ REC-CROWD/
 ├── REC_Crowd_Monitor_Presentation.pdf
 ├── REC_Crowd_Monitor_Technical_Report.pdf
 ├── Cost of Estimations and Bill of Materials.xlsx
-├── simulation.mp4                          # Wokwi circuit simulation recording
-├── source/                                 # Editable original files (pptx/docx)
+├── Simulations/
+│   ├── Simulation for Dual Entry.mp4          # REC Cafe — ultrasonic entry/exit sensing
+│   └── Simulation for Multiple Entry.mp4      # Hut Cafe & REC Mart — AI camera occupancy sensing
+├── source/                                    # Editable original files (pptx/docx)
 ├── diagrams/
 │   ├── REC_Crowd_Monitor_System_Architecture_Diagram.pdf
 │   ├── REC_Crowd_Monitor_Block_Diagram.pdf
