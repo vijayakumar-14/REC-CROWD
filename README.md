@@ -2,9 +2,7 @@
 
 **An IoT-Based Real-Time Crowd Monitoring & Management System for College Open Spaces**
 
-Submitted for DEVS Club — IoT Task Evaluation, Rajalakshmi Engineering College
-
-Author: **Vijaya Kumar A** — Mechatronics Engineering Department
+A personal IoT project by **Vijaya Kumar A** — Mechatronics Engineering Department, Rajalakshmi Engineering College.
 
 ---
 
@@ -130,13 +128,12 @@ Reference firmware for both sensing node types is in the [`firmware/`](firmware)
 ```
 REC-CROWD/
 ├── README.md
-├── REC_Crowd_Monitor_Presentation.pdf
 ├── REC_Crowd_Monitor_Technical_Report.pdf
 ├── Cost of Estimations and Bill of Materials.xlsx
 ├── Simulations/
 │   ├── Simulation for Dual Entry.mp4          # REC Cafe — ultrasonic entry/exit sensing
 │   └── Simulation for Multiple Entry.mp4      # Hut Cafe & REC Mart — AI camera occupancy sensing
-├── source/                                    # Editable original files (pptx/docx)
+├── source/                                    # Editable original files
 ├── diagrams/
 │   ├── REC_Crowd_Monitor_System_Architecture_Diagram.pdf
 │   ├── REC_Crowd_Monitor_Block_Diagram.pdf
@@ -155,7 +152,7 @@ REC-CROWD/
 
 - Campus Wi-Fi footfall analytics integration for higher accuracy
 - AI-based crowd prediction (forecasting peak times from historical data)
-- Expansion to library seats, parking lots, and free rooms
+- Expansion to library seats, parking lots, and lab occupancy
 - Push notifications for "best time to visit" recommendations
 
 ---
@@ -168,7 +165,7 @@ REC-CROWD/
 
 ## 📄 License
 
-This project was developed for academic submission (DEVS Club IoT Task Evaluation, Rajalakshmi Engineering College).
+This is a personal academic project, open for reference and learning purposes.
 
 ---
 
