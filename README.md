@@ -132,8 +132,7 @@ REC-CROWD/
 ├── Cost of Estimations and Bill of Materials.xlsx
 ├── Simulations/
 │   ├── Simulation for Dual Entry.mp4          # REC Cafe — ultrasonic entry/exit sensing
-│   └── Simulation for Multiple Entry.mp4      # Hut Cafe & REC Mart — AI camera occupancy sensing
-├── source/                                    # Editable original files
+│   └── Simulation for Multiple Entry.mp4      # Hut Cafe & REC Mart — AI camera occupancy sensing                                
 ├── diagrams/
 │   ├── REC_Crowd_Monitor_System_Architecture_Diagram.pdf
 │   ├── REC_Crowd_Monitor_Block_Diagram.pdf
